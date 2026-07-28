@@ -1,49 +1,91 @@
-# 📊 Sarpanah — Horse Marketplace Data Analytics Project
+# 🐎 Sarpanah — Horse Marketplace Data Analytics
+
+<p align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=30&duration=3000&pause=1000&color=8B4513&center=true&vCenter=true&width=850&lines=Horse+Marketplace+Data+Analytics;Business+Intelligence+%26+EDA;Python+%7C+Pandas+%7C+Matplotlib+%7C+Jupyter" />
+
+</p>
 
 <p align="center">
 
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-orange?style=for-the-badge)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter)
-![EDA](https://img.shields.io/badge/EDA-Exploratory%20Data%20Analysis-success?style=for-the-badge)
+![EDA](https://img.shields.io/badge/EDA-Business%20Analytics-success?style=for-the-badge)
 
 </p>
 
 ---
 
-# 📖 Project Overview
+# 📖 Overview
 
-This project performs an **end-to-end Exploratory Data Analysis (EDA)** on the **Sarpanah Horse Marketplace**, a platform built for buying, selling, and discussing horses.
+**Sarpanah** is a Business Intelligence and Exploratory Data Analysis project built around a horse buying, selling, and community marketplace.
 
-The analysis explores:
+The project analyzes marketplace performance, pricing behavior, seller activity, geographic trends, and forum engagement using a synthetic dataset that mirrors the production Django database schema.
 
-- 🐎 Horse marketplace trends
-- 💰 Pricing behavior
-- 🌍 Geographic distribution
-- 👤 Seller activity
-- 📈 Listing performance
-- 💬 Community engagement
-- 📊 Business insights
-- 🚀 Product recommendations
-
-The project uses a **synthetic dataset** that mirrors the structure of the actual Django database, making it production-ready once real marketplace data becomes available.
+The goal is to generate actionable business insights that help improve marketplace growth, user engagement, and decision-making.
 
 ---
 
-# 🎯 Project Objectives
+# ✨ Features
 
-The analysis aims to answer questions such as:
+### 📊 Data Analytics
 
-- Which horse breeds have the highest average prices?
-- Which breeds are most popular?
-- Which locations have the highest number of listings?
-- How active are sellers?
-- Which horse purposes dominate the marketplace?
-- How healthy is the listing funnel?
-- Which forum categories receive the most engagement?
-- What business improvements can increase marketplace growth?
+- Data Cleaning
+- Data Validation
+- Missing Value Detection
+- Duplicate Detection
+- Summary Statistics
+
+### 🐎 Marketplace Analytics
+
+- Breed Analysis
+- Price Distribution
+- Horse Purpose Analysis
+- Listing Status Analysis
+- Geographic Distribution
+
+### 👤 Seller Analytics
+
+- Seller Performance
+- Listings per Seller
+- Average Listing Price
+- Seller Ranking
+
+### 💬 Community Analytics
+
+- Forum Categories
+- Topic Analysis
+- Comment Analysis
+- Engagement Metrics
+- Community Growth
+
+### 📈 Business Intelligence
+
+- KPI Analysis
+- Trend Analysis
+- Correlation Analysis
+- Product Recommendations
+- Business Insights
+
+---
+
+# 📑 Table of Contents
+
+- Overview
+- Features
+- Project Structure
+- Dataset
+- Installation
+- Analysis Workflow
+- Charts
+- Business Questions
+- Insights
+- Technologies
+- Future Improvements
+- Author
 
 ---
 
@@ -53,9 +95,7 @@ The analysis aims to answer questions such as:
 horse_data_analyst/
 
 ├── generate_data.py
-│
 ├── build_notebook.py
-│
 ├── sarpanah_market_analysis.ipynb
 │
 ├── data/
@@ -69,8 +109,8 @@ horse_data_analyst/
 ├── charts/
 │   ├── breed_distribution.png
 │   ├── price_distribution.png
-│   ├── seller_activity.png
 │   ├── listings_by_city.png
+│   ├── seller_activity.png
 │   ├── forum_engagement.png
 │   └── ...
 │
@@ -79,245 +119,195 @@ horse_data_analyst/
 
 ---
 
-# 📊 Dataset Overview
+# 📊 Project Dashboard
 
-The project includes multiple datasets representing the complete marketplace ecosystem.
+> Replace these images with your own screenshots.
+
+<p align="center">
+
+<img src="screenshots/dashboard.png" width="90%">
+
+</p>
+
+---
+
+# 📈 Analysis Workflow
+
+```text
+             Synthetic Dataset
+                     │
+                     ▼
+            Data Cleaning & Validation
+                     │
+                     ▼
+      Exploratory Data Analysis (EDA)
+                     │
+                     ▼
+        Charts & Visualizations
+                     │
+                     ▼
+          Business Intelligence
+                     │
+                     ▼
+       Recommendations & Insights
+```
+
+---
+
+# 📊 Dataset Overview
 
 | Dataset | Description |
 |----------|-------------|
-| **users.csv** | Marketplace users and sellers |
-| **breeds.csv** | Horse breed information |
-| **horses.csv** | Horse listings |
-| **forum_categories.csv** | Community categories |
-| **forum_topics.csv** | Discussion topics |
-| **forum_comments.csv** | Replies and comments |
+| users.csv | User Information |
+| breeds.csv | Horse Breed Details |
+| horses.csv | Marketplace Listings |
+| forum_categories.csv | Community Categories |
+| forum_topics.csv | Discussion Topics |
+| forum_comments.csv | User Comments |
 
 ---
 
-# 🧩 Why Synthetic Data?
+# 📈 Analysis Modules
 
-The live **Sarpanah Marketplace** is still under development and does not yet contain enough real-world marketplace activity.
+## 🐎 Marketplace Analysis
 
-To simulate realistic business conditions, this project generates synthetic data that:
-
-- Matches the Django database schema
-- Uses identical column names
-- Preserves foreign key relationships
-- Mimics realistic marketplace behavior
-- Represents regional horse pricing patterns
-- Simulates buyer and seller activity
-- Includes forum discussions and engagement
-
-Once production data becomes available, simply replace the CSV files or connect directly to the database without changing the notebook logic.
+- Breed Distribution
+- Listing Status
+- Horse Purpose
+- Marketplace Composition
 
 ---
 
-# 📈 Exploratory Data Analysis
+## 💰 Pricing Analysis
 
-The notebook covers a complete business analytics workflow.
-
-## 1️⃣ Data Quality Assessment
-
-- Missing values
-- Duplicate records
-- Data types
-- Summary statistics
-- Data consistency checks
-
----
-
-## 2️⃣ Marketplace Overview
-
-- Total horses
-- Total sellers
-- Total breeds
-- Listing status distribution
-- Marketplace composition
-
----
-
-## 3️⃣ Breed Analysis
-
-- Most popular breeds
-- Average price by breed
-- Breed distribution
-- Imported vs Local breeds
-
----
-
-## 4️⃣ Pricing Analysis
-
-Visualizations include:
-
-- Price Distribution
 - Average Price by Breed
-- Price by Horse Purpose
+- Price Distribution
 - Price vs Age
 - Price vs Height
 - Correlation Heatmap
 
 ---
 
-## 5️⃣ Horse Purpose Analysis
-
-Marketplace segmentation based on purpose:
-
-- Tent Pegging
-- Racing
-- Breeding
-- Riding
-- Farm Work
-- Polo
-- Show Horses
-
----
-
-## 6️⃣ Geographic Analysis
-
-Marketplace activity across different cities.
-
-Includes:
+## 🌍 Geographic Analysis
 
 - Listings by City
-- Average Price by Region
-- Seller Distribution
-- Geographic Heatmaps
+- Regional Distribution
+- Marketplace Coverage
 
 ---
 
-## 7️⃣ Marketplace Trends
+## 👤 Seller Analytics
 
-Business KPIs such as:
-
-- Listings over time
-- Active vs Sold horses
-- Marketplace growth
-- Listing lifecycle
-
----
-
-## 8️⃣ Seller Analytics
-
-Seller performance metrics including:
-
-- Listings per seller
-- Average listing price
-- Seller ranking
-- Most active sellers
-
----
-
-## 9️⃣ Community Forum Analytics
-
-Analyze engagement across discussion categories.
-
-Topics include:
-
-- Tent Pegging
-- Horse Care
-- Training
-- Breeding
-- General Discussion
-
-Metrics include:
-
-- Number of Topics
-- Number of Replies
-- Most Viewed Topics
-- Engagement Rate
-
----
-
-## 🔟 Business Insights
-
-The notebook concludes with key findings, including:
-
-- Highest-value horse breeds
-- Best-performing marketplace categories
-- Underrepresented regions
-- Pricing patterns
-- User engagement trends
-- Marketplace opportunities
-
----
-
-# 📊 Charts Included
-
-The notebook exports publication-quality visualizations.
-
-Examples include:
-
-- Breed Distribution
-- Horse Price Distribution
-- Average Price by Breed
-- Listings by City
-- Marketplace Growth
-- Correlation Matrix
 - Seller Activity
-- Listing Status
-- Purpose Distribution
-- Forum Engagement
-- Top Categories
-- Monthly Listing Trend
+- Listings per Seller
+- Average Price
+- Seller Ranking
 
 ---
 
-# ⚙️ Technologies Used
+## 💬 Community Analytics
 
-## Programming
-
-- Python
-
----
-
-## Data Analysis
-
-- Pandas
-- NumPy
+- Discussion Categories
+- Forum Topics
+- Comment Analysis
+- Community Engagement
 
 ---
 
-## Data Visualization
+# 📸 Charts Included
 
-- Matplotlib
+✔ Breed Distribution
+
+✔ Price Distribution
+
+✔ Price by Breed
+
+✔ Price vs Age
+
+✔ Correlation Matrix
+
+✔ Listing Status
+
+✔ Seller Analytics
+
+✔ Marketplace Trends
+
+✔ Geographic Analysis
+
+✔ Forum Engagement
+
+✔ Discussion Categories
+
+✔ Monthly Listing Growth
 
 ---
 
-## Notebook Environment
+# 💡 Business Questions
 
-- Jupyter Notebook
+This project answers questions such as:
+
+- Which horse breeds command the highest prices?
+- Which breeds dominate the marketplace?
+- Which cities have the most listings?
+- What factors influence horse prices?
+- Which sellers contribute the most inventory?
+- Which forum categories generate the highest engagement?
+- How healthy is the marketplace sales funnel?
+- What improvements can increase user engagement?
 
 ---
 
-## Data Generation
+# 📊 Key Business Insights
 
-- Faker
+- Imported horse breeds have significantly higher prices than local breeds.
+- Tent Pegging dominates both marketplace listings and forum discussions.
+- Breed influences pricing more than age or height.
+- Most sellers are occasional sellers with only a few listings.
+- Community engagement closely reflects marketplace demand.
+- Negotiable listings make up the majority of the marketplace.
+
+---
+
+# 📈 Technologies Used
+
+| Technology | Purpose |
+|------------|---------|
+| 🐍 Python | Programming |
+| 🐼 Pandas | Data Analysis |
+| 🔢 NumPy | Numerical Computing |
+| 📊 Matplotlib | Data Visualization |
+| 📓 Jupyter Notebook | Interactive Analysis |
+| 🎲 Faker | Synthetic Data Generation |
 
 ---
 
 # 🚀 Installation
 
-Clone the repository
+## Clone Repository
 
 ```bash
 git clone https://github.com/yourusername/sarpanah-data-analysis.git
 ```
 
-Navigate to the project
+---
+
+## Navigate
 
 ```bash
 cd horse_data_analyst
 ```
 
-Install dependencies
+---
+
+## Install Requirements
 
 ```bash
-pip install pandas numpy matplotlib faker notebook nbconvert
+pip install pandas numpy matplotlib seaborn faker notebook nbconvert
 ```
 
 ---
 
-# ▶️ Generate Dataset
+## Generate Dataset
 
 ```bash
 python generate_data.py
@@ -325,7 +315,7 @@ python generate_data.py
 
 ---
 
-# ▶️ Open Notebook
+## Launch Notebook
 
 ```bash
 jupyter notebook sarpanah_market_analysis.ipynb
@@ -333,7 +323,7 @@ jupyter notebook sarpanah_market_analysis.ipynb
 
 ---
 
-# ▶️ Execute Notebook
+## Execute Notebook
 
 ```bash
 jupyter nbconvert --to notebook --execute --inplace sarpanah_market_analysis.ipynb
@@ -341,106 +331,72 @@ jupyter nbconvert --to notebook --execute --inplace sarpanah_market_analysis.ipy
 
 ---
 
-# 📈 Analysis Workflow
+# 📸 Results Preview
 
-```text
-Generate Dataset
-        │
-        ▼
-Load CSV Files
-        │
-        ▼
-Data Cleaning
-        │
-        ▼
-Exploratory Data Analysis
-        │
-        ▼
-Data Visualization
-        │
-        ▼
-Business Insights
-        │
-        ▼
-Recommendations
-```
+> Add your notebook screenshots here.
 
----
+| Dashboard | Price Analysis |
+|------------|----------------|
+| ![](screenshots/dashboard.png) | ![](screenshots/price_analysis.png) |
 
-# 💡 Key Business Questions
-
-The project answers questions such as:
-
-- Which horse breeds generate the highest revenue?
-- Which locations have the largest marketplace activity?
-- Which horse purposes dominate listings?
-- Which sellers contribute the most inventory?
-- How engaged is the community forum?
-- Which forum categories are growing fastest?
-- What pricing trends exist across breeds?
-- What product improvements could increase user engagement?
+| Seller Analytics | Forum Analytics |
+|------------------|-----------------|
+| ![](screenshots/seller_analysis.png) | ![](screenshots/forum_analysis.png) |
 
 ---
 
 # 🌟 Future Improvements
 
-Future enhancements may include:
-
 - Interactive Power BI Dashboard
 - Tableau Dashboard
-- SQL Data Warehouse Integration
-- PostgreSQL Support
-- Live Django Database Connection
+- SQL Data Warehouse
+- PostgreSQL Integration
+- Live Django Database
 - Machine Learning Price Prediction
-- Horse Recommendation System
-- Seller Performance Dashboard
+- Recommendation Engine
+- Time Series Forecasting
 - Customer Segmentation
-- Demand Forecasting
-- Time Series Analysis
-- AI-Powered Business Insights
-
----
-
-# 📌 Production Integration
-
-Once the live marketplace is operational:
-
-- Replace synthetic CSVs with production exports
-- Connect directly to PostgreSQL or SQLite
-- Schedule automated data refreshes
-- Build real-time dashboards
-- Track KPIs continuously
+- KPI Dashboard
+- Real-Time Analytics
 
 ---
 
 # 👨‍💻 Author
 
-**Abdul Wasay**
+## Abdul Wasay
 
 **BS Computer Science**
 
 **Data Science Specialization**
 
+📧 Email: your-email@example.com
+
+💼 LinkedIn: https://linkedin.com/in/your-profile
+
+🐙 GitHub: https://github.com/yourusername
+
 ---
 
 # ⭐ Support
 
-If you found this project useful:
+If you found this project helpful,
 
 ⭐ Star this repository
 
-🍴 Fork the project
+🍴 Fork it
 
-🐛 Report issues
+🐛 Report Issues
 
-🚀 Contribute improvements
+🚀 Submit Pull Requests
 
 ---
 
 <p align="center">
 
-## 📊 Turning Marketplace Data into Actionable Business Insights
+## 🐎 Transforming Horse Marketplace Data into Actionable Business Insights
 
-**Built with ❤️ using Python, Pandas, Matplotlib & Jupyter Notebook**
+### Built with ❤️ using Python, Pandas, Matplotlib & Jupyter Notebook
+
+⭐ If you like this project, don't forget to star the repository!
 
 </p>
