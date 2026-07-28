@@ -1,0 +1,421 @@
+topic_id,category_id,category,author_id,is_pinned,views,comment_count,created_at
+1,1,Tent Pegging,201,False,33,2,2025-11-07 07:09:45
+2,1,Tent Pegging,45,False,45,3,2024-05-01 00:06:49
+3,2,Health & Veterinary Care,153,False,39,1,2025-12-20 02:28:38
+4,3,Training & Behaviour,114,False,31,2,2024-09-30 16:14:34
+5,4,Breeding & Bloodlines,176,False,38,2,2026-07-15 11:36:19
+6,1,Tent Pegging,170,False,57,6,2024-04-05 12:13:24
+7,1,Tent Pegging,137,False,49,3,2025-03-28 20:01:44
+8,3,Training & Behaviour,82,False,42,2,2025-04-10 14:56:35
+9,4,Breeding & Bloodlines,89,False,36,1,2024-05-18 16:52:32
+10,1,Tent Pegging,104,False,59,7,2024-07-17 03:37:15
+11,3,Training & Behaviour,111,False,34,2,2026-07-05 18:54:14
+12,1,Tent Pegging,98,False,92,7,2025-11-07 01:03:39
+13,4,Breeding & Bloodlines,172,False,35,1,2024-07-14 00:48:42
+14,4,Breeding & Bloodlines,5,False,40,3,2024-08-11 16:33:20
+15,1,Tent Pegging,165,False,73,6,2025-10-08 00:12:55
+16,2,Health & Veterinary Care,99,False,63,3,2025-07-05 22:48:49
+17,1,Tent Pegging,188,False,50,4,2025-01-02 18:40:42
+18,5,Buying & Selling Advice,124,False,74,6,2025-07-26 13:36:22
+19,1,Tent Pegging,133,False,36,3,2024-05-01 12:47:50
+20,1,Tent Pegging,170,False,72,5,2024-05-01 07:06:17
+21,3,Training & Behaviour,121,False,41,1,2025-12-06 07:38:35
+22,4,Breeding & Bloodlines,188,False,38,2,2025-05-29 23:44:14
+23,2,Health & Veterinary Care,10,False,45,5,2026-07-17 09:30:15
+24,2,Health & Veterinary Care,14,False,59,2,2025-03-29 05:20:52
+25,1,Tent Pegging,22,False,56,4,2024-07-16 00:14:31
+26,1,Tent Pegging,220,True,123,7,2025-02-03 04:00:13
+27,3,Training & Behaviour,61,False,34,2,2026-01-23 07:04:21
+28,2,Health & Veterinary Care,22,False,58,6,2024-08-13 08:36:39
+29,3,Training & Behaviour,164,False,46,1,2024-09-16 20:46:19
+30,1,Tent Pegging,89,False,36,3,2024-03-25 09:24:43
+31,5,Buying & Selling Advice,103,False,33,2,2026-01-09 19:12:49
+32,3,Training & Behaviour,98,False,33,1,2025-08-28 22:52:54
+33,2,Health & Veterinary Care,112,False,25,0,2024-01-19 10:17:10
+34,1,Tent Pegging,205,False,30,1,2025-11-28 05:14:44
+35,6,General Discussion,175,False,60,5,2024-03-04 17:14:51
+36,5,Buying & Selling Advice,70,False,51,3,2025-02-18 21:45:19
+37,4,Breeding & Bloodlines,173,False,45,1,2025-01-10 14:50:39
+38,4,Breeding & Bloodlines,50,False,58,5,2026-03-18 17:13:39
+39,4,Breeding & Bloodlines,106,False,34,2,2024-05-31 18:28:25
+40,1,Tent Pegging,186,False,40,2,2025-03-16 02:04:42
+41,1,Tent Pegging,15,False,29,1,2026-07-11 23:05:30
+42,1,Tent Pegging,154,False,69,5,2024-07-08 04:39:54
+43,3,Training & Behaviour,206,False,49,2,2024-10-14 00:40:23
+44,1,Tent Pegging,120,False,46,4,2024-04-27 14:49:44
+45,1,Tent Pegging,66,False,64,5,2024-09-08 14:31:52
+46,1,Tent Pegging,46,False,44,2,2025-11-15 09:49:13
+47,2,Health & Veterinary Care,166,False,28,1,2026-02-03 09:13:32
+48,2,Health & Veterinary Care,111,False,37,1,2024-12-05 06:02:19
+49,2,Health & Veterinary Care,184,False,27,1,2025-02-06 08:04:49
+50,1,Tent Pegging,147,False,44,2,2025-01-24 06:54:32
+51,1,Tent Pegging,164,False,57,4,2024-01-02 08:20:52
+52,2,Health & Veterinary Care,1,False,36,1,2026-03-11 14:52:15
+53,4,Breeding & Bloodlines,123,False,41,2,2025-11-08 09:24:29
+54,3,Training & Behaviour,18,False,54,3,2026-04-19 01:27:29
+55,1,Tent Pegging,146,False,64,4,2026-04-11 13:34:56
+56,2,Health & Veterinary Care,24,False,48,3,2025-07-21 13:26:06
+57,2,Health & Veterinary Care,75,False,43,3,2024-11-11 12:52:48
+58,5,Buying & Selling Advice,100,False,68,5,2024-06-14 20:36:00
+59,4,Breeding & Bloodlines,7,False,32,1,2026-07-10 02:36:28
+60,1,Tent Pegging,203,False,62,3,2026-04-19 17:14:27
+61,2,Health & Veterinary Care,10,False,28,0,2025-06-11 01:27:56
+62,3,Training & Behaviour,202,False,39,6,2024-03-07 12:14:29
+63,6,General Discussion,60,True,84,2,2024-04-21 21:36:09
+64,3,Training & Behaviour,121,False,32,1,2024-03-12 03:36:39
+65,1,Tent Pegging,4,False,51,3,2024-09-24 13:54:30
+66,2,Health & Veterinary Care,44,False,58,3,2026-07-07 03:39:40
+67,1,Tent Pegging,158,False,49,3,2024-12-08 15:32:23
+68,1,Tent Pegging,174,False,60,4,2025-09-16 11:58:02
+69,3,Training & Behaviour,196,False,34,4,2024-03-11 19:35:22
+70,2,Health & Veterinary Care,179,False,40,1,2025-07-28 15:53:27
+71,3,Training & Behaviour,149,False,44,4,2024-03-04 05:21:53
+72,2,Health & Veterinary Care,125,True,102,4,2024-05-05 09:33:25
+73,6,General Discussion,207,False,51,4,2026-01-09 11:01:52
+74,1,Tent Pegging,45,False,83,6,2024-02-28 10:37:13
+75,1,Tent Pegging,61,False,68,5,2024-10-25 02:39:26
+76,2,Health & Veterinary Care,161,False,31,1,2024-11-19 06:51:17
+77,5,Buying & Selling Advice,204,False,44,2,2024-08-19 19:13:42
+78,6,General Discussion,172,False,32,1,2024-03-07 23:27:58
+79,1,Tent Pegging,54,False,45,6,2025-11-06 05:44:00
+80,2,Health & Veterinary Care,8,False,74,5,2026-01-23 12:23:58
+81,1,Tent Pegging,174,False,28,1,2025-05-20 22:24:55
+82,2,Health & Veterinary Care,59,False,42,1,2024-06-01 08:05:45
+83,4,Breeding & Bloodlines,52,False,35,2,2025-08-06 08:51:43
+84,2,Health & Veterinary Care,14,False,56,4,2025-11-08 02:13:38
+85,2,Health & Veterinary Care,50,False,46,3,2025-07-11 01:12:39
+86,1,Tent Pegging,16,False,56,2,2025-03-11 21:40:52
+87,1,Tent Pegging,44,False,56,6,2025-06-17 17:26:31
+88,5,Buying & Selling Advice,23,False,78,6,2025-10-01 13:08:40
+89,1,Tent Pegging,64,False,60,6,2025-01-19 23:49:33
+90,2,Health & Veterinary Care,130,False,40,1,2024-02-22 05:27:54
+91,2,Health & Veterinary Care,208,False,28,1,2024-06-01 05:40:30
+92,1,Tent Pegging,143,False,49,3,2024-01-20 07:09:45
+93,6,General Discussion,166,True,85,3,2024-05-20 22:38:28
+94,1,Tent Pegging,147,True,69,6,2026-06-25 16:25:34
+95,1,Tent Pegging,163,False,62,4,2024-01-03 02:50:25
+96,5,Buying & Selling Advice,193,False,41,1,2025-02-23 02:28:37
+97,2,Health & Veterinary Care,148,False,43,2,2024-11-17 18:58:42
+98,1,Tent Pegging,15,False,76,6,2026-03-10 14:46:00
+99,3,Training & Behaviour,166,False,27,2,2026-05-18 01:13:05
+100,1,Tent Pegging,36,False,52,5,2025-06-04 07:05:00
+101,6,General Discussion,195,False,43,3,2024-12-16 04:54:32
+102,2,Health & Veterinary Care,17,False,36,0,2025-08-02 03:30:18
+103,2,Health & Veterinary Care,125,False,45,3,2026-02-17 23:24:52
+104,4,Breeding & Bloodlines,137,False,46,4,2025-03-30 00:24:17
+105,4,Breeding & Bloodlines,23,False,34,2,2024-05-04 12:58:09
+106,1,Tent Pegging,43,False,56,5,2025-03-04 15:53:27
+107,1,Tent Pegging,175,False,52,5,2026-04-21 02:09:29
+108,3,Training & Behaviour,6,False,65,4,2024-12-26 21:49:04
+109,5,Buying & Selling Advice,202,False,31,1,2025-05-21 21:35:05
+110,2,Health & Veterinary Care,136,False,24,0,2026-05-02 00:23:44
+111,4,Breeding & Bloodlines,78,False,31,1,2026-05-31 04:40:29
+112,3,Training & Behaviour,44,False,46,5,2025-02-07 21:46:50
+113,6,General Discussion,159,False,30,1,2024-09-06 18:40:52
+114,2,Health & Veterinary Care,45,False,39,2,2024-08-26 10:19:41
+115,4,Breeding & Bloodlines,33,False,41,3,2025-11-15 21:31:11
+116,3,Training & Behaviour,82,False,30,1,2025-06-18 03:32:45
+117,1,Tent Pegging,42,False,57,5,2026-04-08 23:39:05
+118,1,Tent Pegging,140,False,55,7,2026-02-27 05:34:47
+119,3,Training & Behaviour,29,False,37,1,2026-01-14 01:42:52
+120,3,Training & Behaviour,142,False,34,1,2024-06-30 13:27:24
+121,4,Breeding & Bloodlines,216,False,34,1,2024-12-08 07:47:42
+122,1,Tent Pegging,15,False,35,1,2024-10-30 03:42:35
+123,1,Tent Pegging,197,False,45,3,2025-03-07 17:52:33
+124,2,Health & Veterinary Care,23,False,48,3,2026-03-06 00:49:18
+125,3,Training & Behaviour,171,False,48,3,2025-07-14 21:28:26
+126,1,Tent Pegging,4,False,79,7,2025-03-18 04:32:05
+127,1,Tent Pegging,187,False,45,3,2025-10-20 09:36:34
+128,5,Buying & Selling Advice,37,False,34,2,2024-11-18 18:44:28
+129,2,Health & Veterinary Care,194,False,39,1,2025-08-06 17:48:39
+130,2,Health & Veterinary Care,70,False,67,6,2025-10-05 22:12:09
+131,6,General Discussion,11,False,30,2,2025-04-14 03:06:40
+132,1,Tent Pegging,119,True,82,2,2024-12-14 18:43:14
+133,1,Tent Pegging,164,False,57,4,2026-01-04 01:36:42
+134,3,Training & Behaviour,8,False,24,0,2024-07-04 09:51:51
+135,1,Tent Pegging,127,False,48,3,2024-04-13 15:40:54
+136,1,Tent Pegging,67,False,48,3,2026-01-09 12:05:02
+137,2,Health & Veterinary Care,5,False,31,1,2025-02-07 04:14:51
+138,2,Health & Veterinary Care,82,False,43,2,2025-12-17 04:57:53
+139,2,Health & Veterinary Care,70,False,27,1,2025-07-15 01:08:57
+140,5,Buying & Selling Advice,75,False,33,0,2025-03-29 02:01:32
+141,3,Training & Behaviour,20,False,44,2,2026-03-09 06:19:53
+142,5,Buying & Selling Advice,154,False,45,3,2024-09-16 15:16:43
+143,5,Buying & Selling Advice,70,False,43,3,2025-07-17 03:49:30
+144,2,Health & Veterinary Care,133,False,41,2,2025-03-13 04:00:52
+145,2,Health & Veterinary Care,27,False,23,0,2024-12-04 11:00:50
+146,1,Tent Pegging,57,False,62,4,2024-10-19 16:41:12
+147,1,Tent Pegging,142,False,46,2,2024-06-26 00:59:16
+148,1,Tent Pegging,5,False,59,7,2026-01-14 21:44:07
+149,5,Buying & Selling Advice,209,False,55,2,2024-07-03 05:36:45
+150,1,Tent Pegging,59,False,70,6,2025-04-22 13:45:31
+151,4,Breeding & Bloodlines,111,False,42,2,2024-03-07 01:08:47
+152,2,Health & Veterinary Care,152,False,38,2,2024-04-02 01:34:05
+153,3,Training & Behaviour,171,False,32,2,2024-01-16 22:58:57
+154,4,Breeding & Bloodlines,151,False,53,5,2024-11-06 17:27:04
+155,1,Tent Pegging,42,False,39,2,2026-02-16 17:00:13
+156,3,Training & Behaviour,18,False,47,3,2024-06-02 22:55:39
+157,1,Tent Pegging,73,False,48,3,2024-09-23 20:10:43
+158,6,General Discussion,218,False,30,2,2026-01-07 10:40:36
+159,4,Breeding & Bloodlines,28,False,28,2,2024-10-07 22:31:19
+160,1,Tent Pegging,59,False,57,8,2025-09-25 03:36:29
+161,2,Health & Veterinary Care,127,False,40,2,2024-06-28 18:27:05
+162,1,Tent Pegging,176,False,39,3,2025-11-20 15:52:28
+163,1,Tent Pegging,18,False,42,1,2026-01-08 22:30:58
+164,5,Buying & Selling Advice,4,False,52,3,2026-02-02 17:58:47
+165,1,Tent Pegging,31,False,76,6,2024-08-10 17:07:48
+166,2,Health & Veterinary Care,104,False,48,4,2024-07-09 16:54:19
+167,6,General Discussion,152,False,56,4,2025-02-28 01:09:47
+168,1,Tent Pegging,125,False,62,4,2026-03-05 10:54:54
+169,6,General Discussion,161,True,81,2,2024-07-28 02:33:51
+170,1,Tent Pegging,128,False,56,3,2024-02-11 13:16:14
+171,2,Health & Veterinary Care,160,False,49,4,2024-05-29 15:34:40
+172,2,Health & Veterinary Care,76,False,34,2,2026-02-12 11:01:18
+173,3,Training & Behaviour,139,True,67,1,2026-04-29 03:28:19
+174,5,Buying & Selling Advice,111,False,37,1,2024-07-04 01:38:29
+175,4,Breeding & Bloodlines,97,False,47,2,2025-11-18 11:41:20
+176,2,Health & Veterinary Care,200,False,33,1,2025-04-15 18:19:13
+177,6,General Discussion,111,False,46,1,2024-07-27 22:05:06
+178,1,Tent Pegging,196,False,74,7,2024-06-18 22:03:22
+179,3,Training & Behaviour,68,False,39,1,2026-02-07 11:25:19
+180,5,Buying & Selling Advice,174,False,34,2,2025-07-01 23:59:11
+181,3,Training & Behaviour,152,False,42,4,2024-03-11 02:08:16
+182,2,Health & Veterinary Care,88,False,35,1,2025-08-14 04:48:14
+183,2,Health & Veterinary Care,106,False,70,6,2025-06-29 16:16:02
+184,1,Tent Pegging,87,True,87,5,2024-09-20 17:49:44
+185,1,Tent Pegging,179,False,26,1,2025-12-30 15:40:53
+186,2,Health & Veterinary Care,147,False,63,5,2025-08-29 07:28:05
+187,2,Health & Veterinary Care,208,False,32,2,2025-06-11 10:56:50
+188,3,Training & Behaviour,128,False,40,1,2024-04-27 00:10:37
+189,1,Tent Pegging,74,False,30,2,2025-02-15 21:41:55
+190,1,Tent Pegging,160,False,45,2,2024-05-22 20:26:11
+191,2,Health & Veterinary Care,70,False,32,2,2024-04-14 11:59:56
+192,4,Breeding & Bloodlines,89,False,52,6,2024-04-29 02:09:04
+193,1,Tent Pegging,160,False,31,2,2026-03-11 14:21:27
+194,2,Health & Veterinary Care,161,False,35,2,2026-03-12 22:13:47
+195,2,Health & Veterinary Care,211,False,42,3,2025-12-26 22:01:55
+196,3,Training & Behaviour,112,False,61,4,2026-05-29 10:21:02
+197,1,Tent Pegging,192,False,39,3,2025-04-11 11:05:18
+198,6,General Discussion,217,False,38,1,2025-10-02 16:49:02
+199,6,General Discussion,42,False,30,2,2025-02-02 09:01:24
+200,4,Breeding & Bloodlines,39,True,80,2,2024-10-25 03:08:51
+201,1,Tent Pegging,125,False,80,6,2026-05-19 15:47:20
+202,1,Tent Pegging,169,False,36,0,2026-05-05 11:48:43
+203,2,Health & Veterinary Care,219,False,35,1,2024-03-06 14:32:12
+204,3,Training & Behaviour,6,False,32,1,2024-03-26 22:45:00
+205,1,Tent Pegging,155,False,63,6,2025-04-07 21:28:07
+206,3,Training & Behaviour,147,False,51,3,2026-02-16 02:37:00
+207,2,Health & Veterinary Care,65,False,32,0,2026-02-10 05:02:18
+208,1,Tent Pegging,61,False,42,2,2026-07-20 18:57:34
+209,2,Health & Veterinary Care,150,False,30,1,2025-08-28 18:24:52
+210,2,Health & Veterinary Care,109,False,33,1,2024-12-04 15:56:30
+211,3,Training & Behaviour,71,False,50,3,2025-11-13 16:49:51
+212,5,Buying & Selling Advice,29,False,39,1,2025-05-06 15:36:01
+213,1,Tent Pegging,64,False,36,1,2025-03-07 10:39:54
+214,1,Tent Pegging,122,False,40,2,2025-07-25 06:18:51
+215,1,Tent Pegging,216,False,65,5,2024-03-25 22:19:57
+216,1,Tent Pegging,208,False,31,2,2024-07-08 14:29:39
+217,1,Tent Pegging,3,False,53,5,2025-09-02 11:11:27
+218,2,Health & Veterinary Care,162,False,40,2,2025-05-07 17:29:23
+219,1,Tent Pegging,9,False,67,7,2025-03-01 16:49:19
+220,1,Tent Pegging,179,False,29,0,2025-02-09 09:40:10
+221,2,Health & Veterinary Care,91,False,38,0,2025-10-15 19:11:26
+222,4,Breeding & Bloodlines,209,False,53,4,2026-04-30 20:46:11
+223,6,General Discussion,162,False,53,4,2025-11-19 19:20:07
+224,5,Buying & Selling Advice,22,False,45,3,2024-06-21 03:58:29
+225,4,Breeding & Bloodlines,34,False,41,2,2026-07-11 18:31:34
+226,3,Training & Behaviour,189,False,41,2,2024-07-26 09:36:22
+227,4,Breeding & Bloodlines,205,False,55,4,2025-03-13 18:09:57
+228,2,Health & Veterinary Care,6,False,40,2,2024-02-05 16:23:13
+229,1,Tent Pegging,23,False,36,2,2025-12-19 08:26:57
+230,1,Tent Pegging,103,False,48,3,2025-10-28 06:40:35
+231,6,General Discussion,4,False,33,1,2026-03-27 20:39:01
+232,2,Health & Veterinary Care,173,False,66,5,2026-02-06 15:12:40
+233,2,Health & Veterinary Care,98,False,36,2,2024-07-21 06:10:58
+234,1,Tent Pegging,73,False,58,5,2024-10-21 03:58:14
+235,3,Training & Behaviour,95,False,39,1,2026-06-24 12:12:06
+236,2,Health & Veterinary Care,3,False,34,0,2025-12-29 09:10:24
+237,1,Tent Pegging,83,False,53,5,2025-09-09 13:54:50
+238,3,Training & Behaviour,16,False,35,0,2024-03-21 22:53:56
+239,1,Tent Pegging,61,False,31,2,2026-01-01 13:37:59
+240,2,Health & Veterinary Care,182,True,84,3,2024-03-11 16:48:20
+241,1,Tent Pegging,95,False,43,3,2024-07-24 10:11:57
+242,5,Buying & Selling Advice,129,False,39,3,2026-02-04 14:24:01
+243,4,Breeding & Bloodlines,111,False,37,1,2024-08-08 06:31:41
+244,3,Training & Behaviour,33,False,42,2,2026-02-14 11:55:14
+245,5,Buying & Selling Advice,111,False,28,0,2025-03-15 12:13:38
+246,2,Health & Veterinary Care,68,False,43,2,2025-02-13 17:36:31
+247,6,General Discussion,126,False,36,1,2024-08-22 23:33:30
+248,1,Tent Pegging,205,False,64,4,2025-11-14 12:00:04
+249,5,Buying & Selling Advice,181,False,49,5,2025-12-26 15:58:28
+250,6,General Discussion,217,False,51,3,2024-08-17 23:50:32
+251,3,Training & Behaviour,192,False,37,2,2026-03-01 07:07:06
+252,5,Buying & Selling Advice,150,False,34,1,2024-01-07 09:49:05
+253,1,Tent Pegging,107,False,48,4,2024-04-29 08:38:01
+254,1,Tent Pegging,32,False,49,5,2025-09-04 07:42:55
+255,4,Breeding & Bloodlines,123,False,45,4,2025-12-06 08:24:59
+256,1,Tent Pegging,116,False,58,4,2025-05-19 17:43:35
+257,1,Tent Pegging,165,False,59,6,2025-03-15 13:17:24
+258,3,Training & Behaviour,103,True,84,3,2024-05-18 13:10:52
+259,2,Health & Veterinary Care,166,False,41,4,2024-08-27 10:33:24
+260,5,Buying & Selling Advice,34,False,41,0,2025-07-11 18:08:24
+261,1,Tent Pegging,214,False,41,2,2025-07-24 19:47:00
+262,3,Training & Behaviour,69,False,21,2,2026-05-24 16:17:21
+263,3,Training & Behaviour,95,False,35,0,2024-10-16 11:50:56
+264,2,Health & Veterinary Care,110,False,37,2,2024-05-24 09:19:57
+265,4,Breeding & Bloodlines,166,False,49,2,2024-08-28 21:25:02
+266,3,Training & Behaviour,22,False,59,4,2025-03-27 14:11:39
+267,5,Buying & Selling Advice,216,False,31,0,2025-01-21 06:28:28
+268,1,Tent Pegging,76,False,55,3,2026-06-02 04:32:48
+269,5,Buying & Selling Advice,106,False,24,0,2024-05-26 18:37:56
+270,2,Health & Veterinary Care,185,False,53,3,2026-06-02 02:24:13
+271,1,Tent Pegging,5,False,41,2,2024-06-25 23:49:22
+272,1,Tent Pegging,216,False,54,3,2025-09-02 10:30:41
+273,6,General Discussion,186,False,52,3,2025-12-07 19:33:37
+274,2,Health & Veterinary Care,208,False,40,3,2024-10-17 19:00:49
+275,3,Training & Behaviour,112,True,98,2,2026-04-10 02:58:53
+276,4,Breeding & Bloodlines,168,False,49,2,2026-01-11 04:19:05
+277,1,Tent Pegging,155,False,54,3,2026-01-26 02:19:47
+278,2,Health & Veterinary Care,173,False,52,3,2025-09-05 14:33:51
+279,1,Tent Pegging,209,False,44,5,2024-01-25 16:14:41
+280,3,Training & Behaviour,216,False,65,5,2026-04-16 15:48:44
+281,2,Health & Veterinary Care,190,False,47,6,2025-11-22 16:43:03
+282,6,General Discussion,86,False,43,1,2024-01-13 05:34:28
+283,3,Training & Behaviour,111,False,34,1,2025-10-07 17:53:37
+284,2,Health & Veterinary Care,153,False,38,0,2026-05-11 01:58:13
+285,2,Health & Veterinary Care,10,False,35,2,2026-01-27 07:11:14
+286,1,Tent Pegging,174,False,48,2,2026-01-27 22:17:10
+287,2,Health & Veterinary Care,148,False,36,3,2025-05-05 15:44:49
+288,5,Buying & Selling Advice,160,False,37,2,2025-06-22 16:18:11
+289,5,Buying & Selling Advice,186,False,61,4,2024-10-25 13:47:01
+290,1,Tent Pegging,219,False,63,4,2025-12-28 17:43:34
+291,1,Tent Pegging,189,False,62,5,2025-07-13 15:18:03
+292,2,Health & Veterinary Care,124,False,47,3,2024-07-19 13:04:06
+293,3,Training & Behaviour,127,False,32,0,2025-04-16 16:57:47
+294,2,Health & Veterinary Care,143,False,41,2,2024-03-14 02:07:34
+295,3,Training & Behaviour,41,False,34,0,2024-09-28 09:50:22
+296,1,Tent Pegging,129,False,39,4,2024-02-19 15:55:41
+297,4,Breeding & Bloodlines,125,False,26,0,2025-02-04 12:18:21
+298,4,Breeding & Bloodlines,201,False,28,0,2025-07-05 20:20:36
+299,1,Tent Pegging,198,False,55,4,2026-05-15 07:17:54
+300,1,Tent Pegging,181,False,27,0,2024-03-19 07:52:11
+301,2,Health & Veterinary Care,113,False,43,2,2025-12-11 03:15:06
+302,1,Tent Pegging,157,False,37,1,2024-06-07 05:54:56
+303,2,Health & Veterinary Care,27,False,39,2,2024-09-16 11:56:14
+304,4,Breeding & Bloodlines,75,False,27,0,2025-11-16 20:58:50
+305,6,General Discussion,128,False,34,1,2024-06-03 05:57:27
+306,3,Training & Behaviour,210,False,36,2,2024-08-02 00:31:47
+307,3,Training & Behaviour,197,False,43,2,2024-01-11 05:36:09
+308,6,General Discussion,130,False,35,1,2024-09-23 01:06:09
+309,1,Tent Pegging,194,False,68,3,2025-10-06 16:38:32
+310,1,Tent Pegging,108,False,37,3,2024-12-20 11:14:30
+311,1,Tent Pegging,204,False,65,5,2025-07-15 23:55:33
+312,1,Tent Pegging,81,False,45,2,2025-09-15 22:37:46
+313,3,Training & Behaviour,195,False,36,2,2024-02-27 14:57:16
+314,1,Tent Pegging,162,False,108,9,2026-03-18 10:44:30
+315,6,General Discussion,104,False,33,1,2025-11-24 03:08:00
+316,4,Breeding & Bloodlines,202,False,26,0,2025-11-17 20:18:58
+317,1,Tent Pegging,208,False,45,5,2025-09-20 09:03:56
+318,5,Buying & Selling Advice,134,False,52,4,2026-04-20 02:07:15
+319,5,Buying & Selling Advice,41,True,82,1,2024-02-06 09:13:33
+320,5,Buying & Selling Advice,152,False,22,0,2025-02-05 20:40:08
+321,3,Training & Behaviour,199,False,42,3,2025-04-17 03:46:56
+322,5,Buying & Selling Advice,67,False,53,4,2026-02-27 08:56:53
+323,1,Tent Pegging,2,False,41,2,2025-12-04 22:33:02
+324,5,Buying & Selling Advice,145,False,56,5,2026-04-08 10:26:31
+325,1,Tent Pegging,36,False,86,7,2025-08-09 16:23:55
+326,2,Health & Veterinary Care,213,False,40,2,2025-10-02 02:26:51
+327,6,General Discussion,55,False,59,3,2025-11-24 02:12:10
+328,4,Breeding & Bloodlines,200,False,46,3,2025-09-05 06:33:26
+329,1,Tent Pegging,126,False,42,3,2025-10-09 15:59:30
+330,5,Buying & Selling Advice,34,False,49,3,2026-03-08 04:56:29
+331,3,Training & Behaviour,192,False,37,2,2024-08-31 15:24:27
+332,6,General Discussion,105,False,50,5,2024-06-20 09:37:49
+333,5,Buying & Selling Advice,76,True,78,1,2026-01-24 20:37:02
+334,1,Tent Pegging,201,False,58,8,2026-07-04 22:47:06
+335,2,Health & Veterinary Care,80,False,41,2,2026-05-28 21:12:35
+336,5,Buying & Selling Advice,214,False,36,1,2024-07-25 07:30:03
+337,2,Health & Veterinary Care,118,False,33,1,2025-11-29 22:35:00
+338,3,Training & Behaviour,187,False,30,1,2025-05-20 04:56:31
+339,1,Tent Pegging,160,False,39,2,2025-09-28 08:03:03
+340,3,Training & Behaviour,172,False,29,2,2025-11-19 07:49:25
+341,2,Health & Veterinary Care,7,False,44,3,2026-06-07 13:30:41
+342,4,Breeding & Bloodlines,165,False,36,1,2026-05-18 22:11:05
+343,6,General Discussion,148,False,49,3,2024-03-23 03:17:59
+344,3,Training & Behaviour,31,False,38,0,2026-04-06 05:09:25
+345,1,Tent Pegging,5,False,37,1,2025-03-03 03:20:45
+346,2,Health & Veterinary Care,181,False,43,3,2026-06-19 07:17:33
+347,1,Tent Pegging,12,False,75,7,2026-02-02 11:26:34
+348,2,Health & Veterinary Care,44,False,47,2,2025-03-19 06:41:00
+349,1,Tent Pegging,79,False,39,1,2025-09-24 16:21:57
+350,1,Tent Pegging,84,True,108,5,2024-10-08 21:14:19
+351,1,Tent Pegging,212,False,62,4,2024-07-06 21:56:57
+352,1,Tent Pegging,130,False,48,2,2025-08-21 03:39:18
+353,4,Breeding & Bloodlines,142,False,60,5,2025-09-24 08:54:38
+354,1,Tent Pegging,64,False,37,4,2026-05-11 16:59:33
+355,1,Tent Pegging,129,False,92,9,2024-11-12 01:25:23
+356,1,Tent Pegging,43,False,48,4,2024-01-01 20:14:31
+357,1,Tent Pegging,216,False,62,4,2024-11-26 12:02:56
+358,1,Tent Pegging,77,False,37,1,2024-05-19 08:49:17
+359,3,Training & Behaviour,36,False,29,1,2026-05-14 11:02:37
+360,3,Training & Behaviour,157,False,35,1,2026-02-23 05:03:46
+361,3,Training & Behaviour,88,False,52,1,2025-02-10 00:13:36
+362,5,Buying & Selling Advice,70,False,70,6,2025-01-17 00:52:15
+363,1,Tent Pegging,122,False,67,5,2024-01-07 15:32:30
+364,3,Training & Behaviour,21,False,52,3,2024-04-30 10:16:16
+365,3,Training & Behaviour,91,False,57,3,2025-08-07 16:19:51
+366,1,Tent Pegging,179,False,38,2,2024-01-14 02:20:40
+367,1,Tent Pegging,57,False,29,0,2024-01-31 17:30:50
+368,2,Health & Veterinary Care,175,False,35,1,2025-07-09 20:32:04
+369,6,General Discussion,161,False,30,2,2025-04-15 23:18:53
+370,1,Tent Pegging,10,False,61,7,2025-03-12 03:21:20
+371,2,Health & Veterinary Care,44,False,41,1,2026-05-07 04:02:34
+372,1,Tent Pegging,173,False,51,5,2026-07-25 16:26:45
+373,5,Buying & Selling Advice,134,False,57,4,2025-03-02 03:41:17
+374,5,Buying & Selling Advice,144,True,70,1,2025-12-06 03:35:33
+375,1,Tent Pegging,173,False,59,5,2024-03-21 13:35:06
+376,4,Breeding & Bloodlines,93,False,65,5,2026-03-14 12:44:07
+377,1,Tent Pegging,50,False,48,5,2025-06-03 22:44:14
+378,1,Tent Pegging,43,False,48,2,2025-05-26 10:23:02
+379,3,Training & Behaviour,123,False,29,1,2025-11-02 00:13:25
+380,6,General Discussion,161,False,52,2,2025-06-03 07:42:06
+381,5,Buying & Selling Advice,88,False,57,3,2024-03-25 13:24:14
+382,2,Health & Veterinary Care,159,False,42,4,2025-11-12 05:33:50
+383,3,Training & Behaviour,81,False,44,3,2024-04-11 00:25:39
+384,5,Buying & Selling Advice,161,False,56,5,2025-11-01 20:07:28
+385,3,Training & Behaviour,193,False,48,4,2025-09-30 15:13:02
+386,2,Health & Veterinary Care,204,False,33,1,2025-10-27 00:56:19
+387,3,Training & Behaviour,87,False,33,1,2024-02-10 08:18:33
+388,3,Training & Behaviour,50,False,23,0,2024-06-16 18:46:39
+389,5,Buying & Selling Advice,153,False,29,0,2024-04-14 22:14:25
+390,2,Health & Veterinary Care,216,False,50,3,2024-10-27 18:28:23
+391,3,Training & Behaviour,124,False,34,1,2025-11-21 16:47:45
+392,6,General Discussion,12,False,62,4,2024-04-03 23:16:29
+393,6,General Discussion,139,False,55,3,2024-08-14 05:16:54
+394,6,General Discussion,133,False,61,3,2026-06-30 00:03:52
+395,4,Breeding & Bloodlines,144,False,45,2,2024-03-25 19:54:26
+396,4,Breeding & Bloodlines,202,False,38,4,2024-04-16 06:16:39
+397,1,Tent Pegging,219,False,40,1,2026-06-17 12:42:56
+398,5,Buying & Selling Advice,77,False,51,5,2025-10-12 10:05:30
+399,2,Health & Veterinary Care,59,False,34,1,2025-12-25 17:45:03
+400,5,Buying & Selling Advice,189,False,62,5,2025-05-29 23:46:44
+401,1,Tent Pegging,8,False,25,1,2026-05-11 16:24:07
+402,2,Health & Veterinary Care,50,False,34,0,2026-06-28 19:58:16
+403,1,Tent Pegging,93,False,76,5,2024-03-09 04:53:25
+404,1,Tent Pegging,142,False,65,4,2025-01-17 02:12:44
+405,6,General Discussion,36,False,50,3,2025-08-11 15:15:51
+406,1,Tent Pegging,95,False,73,7,2025-08-01 10:13:25
+407,5,Buying & Selling Advice,178,False,56,4,2025-08-04 09:14:56
+408,4,Breeding & Bloodlines,219,False,51,2,2026-04-11 19:42:24
+409,1,Tent Pegging,162,False,92,8,2025-03-11 01:53:22
+410,4,Breeding & Bloodlines,193,False,46,2,2026-03-01 22:48:19
+411,1,Tent Pegging,183,False,36,2,2025-08-03 19:12:32
+412,4,Breeding & Bloodlines,69,False,27,1,2026-06-21 20:12:36
+413,1,Tent Pegging,167,False,54,9,2024-02-26 20:42:51
+414,6,General Discussion,76,False,28,2,2025-11-21 12:21:33
+415,1,Tent Pegging,132,False,74,5,2025-06-06 12:55:51
+416,3,Training & Behaviour,46,False,51,4,2025-11-17 03:20:26
+417,1,Tent Pegging,140,False,52,7,2024-05-01 09:58:44
+418,3,Training & Behaviour,191,False,34,2,2025-03-02 08:46:49
+419,3,Training & Behaviour,184,False,39,1,2026-04-23 17:11:28
+420,5,Buying & Selling Advice,77,False,36,3,2025-03-13 19:57:11

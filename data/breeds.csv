@@ -1,0 +1,11 @@
+breed,origin_country,known_for,origin_type,price_min,price_max,breed_id
+Marwari,India,"Tent pegging, endurance",local,350000,900000,1
+Kathiawari,India,"Tent pegging, endurance",local,300000,800000,2
+Baluchi,Pakistan,"Tent pegging, working horse",local,180000,500000,3
+Punjab / Sindh Local,Pakistan,"Tent pegging, riding",local,120000,400000,4
+Arabian,Arabian Peninsula,"Endurance, show, breeding",imported,900000,3500000,5
+Thoroughbred,England,Racing,imported,1200000,6000000,6
+Akhal-Teke,Turkmenistan,"Endurance, show",imported,1500000,5500000,7
+Andalusian (PRE),Spain,"Dressage, show",imported,1800000,7000000,8
+Friesian,Netherlands,"Dressage, show, driving",imported,2000000,8000000,9
+Quarter Horse,United States,"Riding, racing, working",imported,700000,2800000,10
